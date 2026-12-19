@@ -1,0 +1,138 @@
+
+/* General Styling */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background: #0b1120;
+    color: #f1f5f9;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 30px;
+}
+
+/* Main Container */
+.container {
+    width: 100%;
+    max-width: 850px;
+    background: #151f32;
+    padding: 55px;
+    border-radius: 15px;
+    border: 1px solid #263750;
+    box-shadow: 0 15px 45px rgba(0, 0, 0, 0.3);
+    animation: fadeIn 1s ease;
+}
+
+/* Profile Content */
+.profile {
+    text-align: left;
+}
+
+.greeting {
+    color: #38bdf8;
+    letter-spacing: 4px;
+    font-size: 13px;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+h1 {
+    font-size: 48px;
+    margin-bottom: 10px;
+}
+
+h1 span {
+    color: #38bdf8;
+}
+
+h2 {
+    color: #94a3b8;
+    font-size: 21px;
+    font-weight: 400;
+    margin-bottom: 25px;
+}
+
+/* Divider */
+.divider {
+    width: 65px;
+    height: 4px;
+    background: #38bdf8;
+    border-radius: 5px;
+    margin: 25px 0 35px;
+}
+
+/* Section Headings */
+h3 {
+    color: #38bdf8;
+    font-size: 21px;
+    margin-bottom: 15px;
+}
+
+/* Paragraphs */
+.description {
+    color: #cbd5e1;
+    font-size: 16px;
+    line-height: 1.9;
+    margin-bottom: 30px;
+}
+
+/* Footer */
+.footer {
+    border-top: 1px solid #263750;
+    padding-top: 25px;
+    margin-top: 15px;
+    text-align: center;
+}
+
+.footer p {
+    color: #38bdf8;
+    font-size: 14px;
+    letter-spacing: 1px;
+}
+
+/* Animation */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Mobile Responsive */
+@media (max-width: 600px) {
+
+    body {
+        padding: 15px;
+    }
+
+    .container {
+        padding: 30px 22px;
+    }
+
+    h1 {
+        font-size: 34px;
+    }
+
+    h2 {
+        font-size: 17px;
+    }
+
+    h3 {
+        font-size: 19px;
+    }
+
+    .description {
+        font-size: 14px;
+    }
+}
