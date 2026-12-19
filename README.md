@@ -1,5 +1,7 @@
 # AWS Static Portfolio Website Hosting
+## 🌐 Live Website
 
+**Visit my portfolio:** https://d4t3b1fxejcld.cloudfront.net
 ## Project Overview
 This project demonstrates how to host a static portfolio website using Amazon Web Services (AWS). The website is stored in a private Amazon S3 bucket and delivered globally through Amazon CloudFront.
 
