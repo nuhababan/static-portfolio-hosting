@@ -70,3 +70,6 @@ The project uses AWS services that may incur charges depending on account eligib
 
 **Project Type:** Beginner Cloud Engineering Project  
 **Cloud Provider:** Amazon Web Services (AWS)
+## Architecture Diagram
+
+![AWS Architecture](screenshots/aws-architecture.png)
